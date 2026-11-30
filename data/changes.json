@@ -214,5 +214,191 @@
   "title": "Gemini Apps Privacy Hub",
   "url": "https://support.google.com/gemini/answer/13594961?hl=en",
   "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-11-30",
+  "detected": "2026-11-30",
+  "doc": "controls",
+  "excerpts": [
+   "Select Improve the model for everyone to change whether your chats help train the model."
+  ],
+  "id": "2026-11-30-chatgpt-controls",
+  "quotes_checked": 5,
+  "quotes_missing": [
+   {
+    "criterion": "opt_out",
+    "quote": "Select Improve the model for everyone, turn it off, and select Done."
+   }
+  ],
+  "removed": 2,
+  "title": "Data controls in ChatGPT",
+  "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+  "via": "direct"
+ },
+ {
+  "added": 3,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-11-30",
+  "detected": "2026-11-30",
+  "doc": "temporary",
+  "excerpts": [
+   "You can change the personalization setting before you send your first message.",
+   "Unpersonalized turns off memory, custom instructions, and plugins for this chat.",
+   "Personalized lets ChatGPT use your existing memories, custom instructions, and plugins for this chat."
+  ],
+  "id": "2026-11-30-chatgpt-temporary",
+  "quotes_checked": 2,
+  "quotes_missing": [],
+  "removed": 3,
+  "title": "Temporary Chat FAQ",
+  "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+  "via": "direct"
+ },
+ {
+  "added": 8,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-11-30",
+  "detected": "2026-11-30",
+  "doc": "hub",
+  "excerpts": [
+   "Learn how to manage your Gemini App",
+   "Last updated: December 2, 2026",
+   "We process information from publicly accessible sources and personal data in Gemini Apps so that we can provide, maintain, improve, and develop Google products, services, and machine learning technologies.",
+   "Except where we rely on your consent, processing this information for this purpose is necessary for the legitimate interests of Google and our users in:"
+  ],
+  "id": "2026-11-30-gemini-hub",
+  "quotes_checked": 13,
+  "quotes_missing": [
+   {
+    "criterion": "training",
+    "quote": "Google uses the content of your future chats to train generative AI models."
+   }
+  ],
+  "removed": 8,
+  "title": "Gemini Apps Privacy Hub",
+  "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+  "via": "direct"
+ },
+ {
+  "added": 3,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-11-30",
+  "detected": "2026-11-30",
+  "doc": "activity",
+  "excerpts": [
+   "At the bottom, click Settings Gemini History .",
+   "Click Settings Gemini History .",
+   "Gemini history older than 18 months is auto-deleted by default."
+  ],
+  "id": "2026-11-30-gemini-activity",
+  "quotes_checked": 5,
+  "quotes_missing": [
+   {
+    "criterion": "retention",
+    "quote": "By default, your Gemini history older than 18 months is auto-deleted. You can turn off Auto-delete or change the auto-delete period to 3 or 36 months."
+   }
+  ],
+  "removed": 2,
+  "title": "Manage & delete your history in Gemini Apps",
+  "url": "https://support.google.com/gemini/answer/13278892?hl=en",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-11-30",
+  "detected": "2026-11-30",
+  "doc": "chats",
+  "excerpts": [
+   "Learn how to manage your Gemini App"
+  ],
+  "id": "2026-11-30-gemini-chats",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Chat with Gemini (temporary chats)",
+  "url": "https://support.google.com/gemini/answer/13275745?hl=en",
+  "via": "direct"
+ },
+ {
+  "added": 12,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-11-30",
+  "detected": "2026-11-30",
+  "doc": "privacy",
+  "excerpts": [
+   "Effective November 30, 2026 | Archived versions | Download PDF",
+   "And across our services, you can adjust your privacy settings (like history and personalization settings) to make choices about whether we save some types of data to your Google Account and how we use it.",
+   "Activity on Google services, such as from your searches",
+   "Places you label like home or work"
+  ],
+  "id": "2026-11-30-gemini-privacy",
+  "quotes_checked": 3,
+  "quotes_missing": [
+   {
+    "criterion": "transparency",
+    "quote": "Effective October 16, 2026"
+   }
+  ],
+  "removed": 12,
+  "title": "Google Privacy Policy",
+  "url": "https://policies.google.com/privacy?hl=en-US&gl=US",
+  "via": "direct"
+ },
+ {
+  "added": 5,
+  "app": "grok",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-11-30",
+  "detected": "2026-11-30",
+  "doc": "privacy",
+  "excerpts": [
+   "SpaceX Super Intelligence Privacy Policy",
+   "In the UK: Lionheart Squared Limited, FAO x.ai, 17 Glasshouse Studios, Fryern Court Road, Fordingbridge, Hampshire, SP6 1QX United Kingdom [email protected]",
+   "In the EU: Lionheart Squared (Europe) Ltd, FAO x.ai, 2 Pembroke House, Upper Pembroke Street 28-32, Dublin, D02 EK84, Republic of Ireland [email protected]",
+   "In Switzerland: Lionheart Squared Switzerland SarL, FAO x.ai, Blvd George Favon 43, CH-1204 Geneva, Switzerland [email protected]"
+  ],
+  "id": "2026-11-30-grok-privacy",
+  "quotes_checked": 2,
+  "quotes_missing": [],
+  "removed": 4,
+  "title": "Grok Privacy Policy",
+  "url": "https://x.ai/legal/privacy-policy",
+  "via": "direct"
+ },
+ {
+  "added": 2,
+  "app": "grok",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-11-30",
+  "detected": "2026-11-30",
+  "doc": "faq",
+  "excerpts": [
+   "SpaceX Super Intelligence Consumer FAQs",
+   "If you have any questions or need assistance regarding the use of Grok or subscription issues, please don't hesitate to contact us at [email protected]."
+  ],
+  "id": "2026-11-30-grok-faq",
+  "quotes_checked": 16,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Grok Consumer FAQs",
+  "url": "https://x.ai/legal/faq",
+  "via": "direct"
  }
 ]
