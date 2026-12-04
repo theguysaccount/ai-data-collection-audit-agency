@@ -400,5 +400,118 @@
   "title": "Grok Consumer FAQs",
   "url": "https://x.ai/legal/faq",
   "via": "direct"
+ },
+ {
+  "added": 0,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-04",
+  "detected": "2026-12-04",
+  "doc": "controls",
+  "excerpts": [],
+  "id": "2026-12-04-chatgpt-controls",
+  "quotes_checked": 5,
+  "quotes_missing": [],
+  "removed": 3,
+  "title": "Data controls in ChatGPT",
+  "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+  "via": "direct"
+ },
+ {
+  "added": 2,
+  "app": "claude",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-04",
+  "detected": "2026-12-04",
+  "doc": "incognito",
+  "excerpts": [
+   "The \"Time spent\" chart in your recap includes your time in them, and is designed to count only the time, not use what's in them.",
+   "How can I create and manage projects?"
+  ],
+  "id": "2026-12-04-claude-incognito",
+  "quotes_checked": 3,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Using incognito chats",
+  "url": "https://support.claude.com/en/articles/12260368-using-incognito-chats",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-04",
+  "detected": "2026-12-04",
+  "doc": "hub",
+  "excerpts": [
+   "How can I control whether Gemini Apps use my past chats and tasks to personalize my experience?"
+  ],
+  "id": "2026-12-04-gemini-hub",
+  "quotes_checked": 13,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Gemini Apps Privacy Hub",
+  "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "mistral",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-04",
+  "detected": "2026-12-04",
+  "doc": "privacy",
+  "excerpts": [
+   "TermsAI ModelsAI SystemsMarking and Detection"
+  ],
+  "id": "2026-12-04-mistral-privacy",
+  "quotes_checked": 6,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Mistral AI Privacy Policy",
+  "url": "https://legal.mistral.ai/terms/privacy-policy",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "mistral",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-04",
+  "detected": "2026-12-04",
+  "doc": "opt-out",
+  "excerpts": [
+   "Can I turn off output marking?"
+  ],
+  "id": "2026-12-04-mistral-opt-out",
+  "quotes_checked": 4,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Can I opt out of my input or output data being used for training?",
+  "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "mistral",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-04",
+  "detected": "2026-12-04",
+  "doc": "help-vibe",
+  "excerpts": [
+   "Why couldn't I download my file or export my Canvas?"
+  ],
+  "id": "2026-12-04-mistral-help-vibe",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Mistral AI Help Center: Vibe",
+  "url": "https://help.mistral.ai/en/collections/789629-vibe",
+  "via": "direct"
  }
 ]
