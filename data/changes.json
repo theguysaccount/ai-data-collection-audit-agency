@@ -513,5 +513,54 @@
   "title": "Mistral AI Help Center: Vibe",
   "url": "https://help.mistral.ai/en/collections/789629-vibe",
   "via": "direct"
+ },
+ {
+  "added": 9,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-07",
+  "detected": "2026-12-07",
+  "doc": "controls",
+  "excerpts": [
+   "Trusted Access programs like Daybreak support more sensitive work.",
+   "Daybreak Blue has a separate model improvement setting, similar to the one in ChatGPT.",
+   "It is on by default, and you can turn it off to opt out of having your Daybreak Blue interactions used to improve our models.",
+   "You can find this configuration for Daybreak under \"Data controls\" in the settings menu."
+  ],
+  "id": "2026-12-07-chatgpt-controls",
+  "quotes_checked": 5,
+  "quotes_missing": [
+   {
+    "criterion": "opt_out",
+    "quote": "During Daybreak sessions on your personal account, we may use content from your interactions to improve our models even when “Improve the model for everyone” is off."
+   }
+  ],
+  "removed": 4,
+  "title": "Data controls in ChatGPT",
+  "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+  "via": "direct"
+ },
+ {
+  "added": 9,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-07",
+  "detected": "2026-12-07",
+  "doc": "chats",
+  "excerpts": [
+   "Gemini Apps let you create and edit files directly in your chats.",
+   "You can preview most file types in your chats.",
+   "You can download, export, or share these files.",
+   "You can also choose to pin active documents to the top of your chat for easy access."
+  ],
+  "id": "2026-12-07-gemini-chats",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 5,
+  "title": "Chat with Gemini (temporary chats)",
+  "url": "https://support.google.com/gemini/answer/13275745?hl=en",
+  "via": "direct"
  }
 ]
