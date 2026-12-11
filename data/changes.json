@@ -562,5 +562,179 @@
   "title": "Chat with Gemini (temporary chats)",
   "url": "https://support.google.com/gemini/answer/13275745?hl=en",
   "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-11",
+  "detected": "2026-12-11",
+  "doc": "controls",
+  "excerpts": [
+   "For more information about ads, see: Ads and privacy controls in ChatGPT."
+  ],
+  "id": "2026-12-11-chatgpt-controls",
+  "quotes_checked": 5,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Data controls in ChatGPT",
+  "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+  "via": "direct"
+ },
+ {
+  "added": 2,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-11",
+  "detected": "2026-12-11",
+  "doc": "consumer-faq",
+  "excerpts": [
+   "For more information about our advertising practices, see: Ads and privacy controls in ChatGPT.",
+   "For more information, see: Ads and privacy controls in ChatGPT."
+  ],
+  "id": "2026-12-11-chatgpt-consumer-faq",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 2,
+  "title": "Data usage for consumer services FAQ",
+  "url": "https://help.openai.com/en/articles/7039943-data-usage-for-consumer-services-faq",
+  "via": "direct"
+ },
+ {
+  "added": 9,
+  "app": "claude",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-11",
+  "detected": "2026-12-11",
+  "doc": "privacy",
+  "excerpts": [
+   "Some of our Services may also allow you to create a username, upload a profile picture, or share other information as part of a profile, which may be visible to other users or the public depending on the Service and your settings.",
+   "If you interact with audio features, such as dictation, your speech is converted to a text Input.",
+   "By default, we don't keep your audio and delete the recording after converting the speech to text.",
+   "You can choose to share the audio recordings and voice chat data from your dictation sessions with Anthropic to improve Anthropic AI models."
+  ],
+  "id": "2026-12-11-claude-privacy",
+  "quotes_checked": 9,
+  "quotes_missing": [
+   {
+    "criterion": "training",
+    "quote": "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms)."
+   },
+   {
+    "criterion": "transparency",
+    "quote": "Effective Sep 10, 2026"
+   }
+  ],
+  "removed": 3,
+  "title": "Anthropic Privacy Policy",
+  "url": "https://www.anthropic.com/legal/privacy",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "claude",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-11",
+  "detected": "2026-12-11",
+  "doc": "incognito",
+  "excerpts": [
+   "What happened to Dispatch in Claude Cowork"
+  ],
+  "id": "2026-12-11-claude-incognito",
+  "quotes_checked": 3,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Using incognito chats",
+  "url": "https://support.claude.com/en/articles/12260368-using-incognito-chats",
+  "via": "direct"
+ },
+ {
+  "added": 11,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-11",
+  "detected": "2026-12-11",
+  "doc": "privacy",
+  "excerpts": [
+   "Effective December 10, 2026 | Archived versions | Download PDF",
+   "We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.",
+   "Where possible, we anonymize your information before using it for these purposes.",
+   "Or if you direct us to, we'll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising."
+  ],
+  "id": "2026-12-11-gemini-privacy",
+  "quotes_checked": 3,
+  "quotes_missing": [],
+  "removed": 7,
+  "title": "Google Privacy Policy",
+  "url": "https://policies.google.com/privacy?hl=en-US&gl=US",
+  "via": "direct"
+ },
+ {
+  "added": 0,
+  "app": "mistral",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-11",
+  "detected": "2026-12-11",
+  "doc": "training",
+  "excerpts": [],
+  "id": "2026-12-11-mistral-training",
+  "quotes_checked": 3,
+  "quotes_missing": [
+   {
+    "criterion": "training",
+    "quote": "Exception for Labs and Public Preview models: the training opt-out does not apply to Labs and Public Preview models, whichever subscription plan you adhere to."
+   }
+  ],
+  "removed": 3,
+  "title": "Do you use my user data to train your Artificial Intelligence models?",
+  "url": "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models",
+  "via": "direct"
+ },
+ {
+  "added": 2,
+  "app": "mistral",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-11",
+  "detected": "2026-12-11",
+  "doc": "opt-out",
+  "excerpts": [
+   "Under the Anonymous improvement data section, disable the toggle to prevent API calls and related data from being used to improve Mistral's services.",
+   "How do you handle my data when using the Memories feature?"
+  ],
+  "id": "2026-12-11-mistral-opt-out",
+  "quotes_checked": 4,
+  "quotes_missing": [],
+  "removed": 3,
+  "title": "Can I opt out of my input or output data being used for training?",
+  "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
+  "via": "direct"
+ },
+ {
+  "added": 3,
+  "app": "perplexity",
+  "archive_url": "https://web.archive.org/web/20261207215006/https://www.perplexity.ai/help-center/en/articles/10354873-how-long-does-perplexity-retain-my-search-history-profile-data-and-personal-information",
+  "capture": "20261207215006",
+  "date": "2026-12-07",
+  "detected": "2026-12-11",
+  "doc": "retention",
+  "excerpts": [
+   "You can delete your account yourself using Delete Account in Settings.",
+   "For formal GDPR or privacy erasure requests (which delete all account data), fill out the Data Privacy Form.",
+   "Last modified on December 1, 2026"
+  ],
+  "id": "2026-12-07-perplexity-retention",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 2,
+  "title": "How long Perplexity retains your search and personal data",
+  "url": "https://www.perplexity.ai/help-center/en/articles/10354873-how-long-does-perplexity-retain-my-search-history-profile-data-and-personal-information",
+  "via": "wayback"
  }
 ]
