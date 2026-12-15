@@ -736,5 +736,119 @@
   "title": "How long Perplexity retains your search and personal data",
   "url": "https://www.perplexity.ai/help-center/en/articles/10354873-how-long-does-perplexity-retain-my-search-history-profile-data-and-personal-information",
   "via": "wayback"
+ },
+ {
+  "added": 16,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-15",
+  "detected": "2026-12-15",
+  "doc": "temporary",
+  "excerpts": [
+   "When will I see Chat and Work together?",
+   "We're bringing Chat and Work together in stages, starting with ChatGPT Pro on web, mobile, and desktop.",
+   "Some Plus and Pro users and some Business workspaces already have access to the new experience.",
+   "We plan to expand access to Plus users and self-serve Business workspaces next."
+  ],
+  "id": "2026-12-15-chatgpt-temporary",
+  "quotes_checked": 2,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Temporary Chat FAQ",
+  "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+  "via": "direct"
+ },
+ {
+  "added": 10,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-15",
+  "detected": "2026-12-15",
+  "doc": "hub",
+  "excerpts": [
+   "Last updated: December 14, 2026",
+   "What happens to my data when I use proactive help in Gemini?",
+   "Gemini can offer proactive help-such as morning briefings, timely check-ins, and suggestions-based on your history and Connected Apps data.",
+   "Proactive help requires your Gemini History setting and Tasks to be on."
+  ],
+  "id": "2026-12-15-gemini-hub",
+  "quotes_checked": 13,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Gemini Apps Privacy Hub",
+  "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+  "via": "direct"
+ },
+ {
+  "added": 5,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-15",
+  "detected": "2026-12-15",
+  "doc": "activity",
+  "excerpts": [
+   "If you delete an individual item in Gemini History that came from your ongoing agent chat, it's also removed from Agent.",
+   "Items in Gemini History don't show whether they came from your ongoing agent chat.",
+   "You can't delete your entire ongoing agent chat from Gemini History.",
+   "Learn how to delete your ongoing agent chat."
+  ],
+  "id": "2026-12-15-gemini-activity",
+  "quotes_checked": 5,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Manage & delete your history in Gemini Apps",
+  "url": "https://support.google.com/gemini/answer/13278892?hl=en",
+  "via": "direct"
+ },
+ {
+  "added": 3,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-15",
+  "detected": "2026-12-15",
+  "doc": "chats",
+  "excerpts": [
+   "To have everyday questions, background tasks, and proactive updates in one continuous chat, select Agent in the sidebar.",
+   "Learn how to use & manage your agent in Gemini Apps.",
+   "Tip: You can't manually select a model in your ongoing agent chat."
+  ],
+  "id": "2026-12-15-gemini-chats",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Chat with Gemini (temporary chats)",
+  "url": "https://support.google.com/gemini/answer/13275745?hl=en",
+  "via": "direct"
+ },
+ {
+  "added": 17,
+  "app": "grok",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-15",
+  "detected": "2026-12-15",
+  "doc": "privacy",
+  "excerpts": [
+   "Last Updated: December 11, 2026 (previous version)",
+   "How we may disclose it: To our contracted service providers; in connection with business transfers, for legal purposes; to our related companies; and to Anysphere, Inc.",
+   "(\"Anysphere\") as described in section 4.",
+   "If advertising (Targeting) and analytics (Performance) cookies are both on for grok.com and you then download the Grok Bot desktop app there, we may share the visitor identifier that grok.com stores in your browser with Anysphere, as described in section 4."
+  ],
+  "id": "2026-12-15-grok-privacy",
+  "quotes_checked": 2,
+  "quotes_missing": [
+   {
+    "criterion": "transparency",
+    "quote": "Last Updated: October 27, 2026 (previous version)"
+   }
+  ],
+  "removed": 2,
+  "title": "Grok Privacy Policy",
+  "url": "https://x.ai/legal/privacy-policy",
+  "via": "direct"
  }
 ]
