@@ -850,5 +850,46 @@
   "title": "Grok Privacy Policy",
   "url": "https://x.ai/legal/privacy-policy",
   "via": "direct"
+ },
+ {
+  "added": 7,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-17",
+  "detected": "2026-12-17",
+  "doc": "temporary",
+  "excerpts": [
+   "Chat and Work are now together on ChatGPT Pro and in eligible self-serve ChatGPT Business workspaces.",
+   "We're rolling out this change to ChatGPT Plus on web, mobile, and desktop.",
+   "If you're on Plus, you may not see it yet.",
+   "Owners of eligible Enterprise workspaces can opt in to the beta and choose which roles have access."
+  ],
+  "id": "2026-12-17-chatgpt-temporary",
+  "quotes_checked": 2,
+  "quotes_missing": [],
+  "removed": 7,
+  "title": "Temporary Chat FAQ",
+  "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "claude",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-17",
+  "detected": "2026-12-17",
+  "doc": "incognito",
+  "excerpts": [
+   "How can I create and manage projects?"
+  ],
+  "id": "2026-12-17-claude-incognito",
+  "quotes_checked": 3,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Using incognito chats",
+  "url": "https://support.claude.com/en/articles/12260368-using-incognito-chats",
+  "via": "direct"
  }
 ]
