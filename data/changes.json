@@ -891,5 +891,167 @@
   "title": "Using incognito chats",
   "url": "https://support.claude.com/en/articles/12260368-using-incognito-chats",
   "via": "direct"
+ },
+ {
+  "added": 3,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-21",
+  "detected": "2026-12-21",
+  "doc": "training",
+  "excerpts": [
+   "I opted out of model training.",
+   "Does OpenAI train on derivatives of my conversations, such as synthetic data based on my conversations?",
+   "When we say we don't use your content to improve our models, that includes both new conversations and any derivatives of them, such as model generated data that is based on your conversations, or chains of thought generated from them."
+  ],
+  "id": "2026-12-21-chatgpt-training",
+  "quotes_checked": 4,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "How your data is used to improve model performance",
+  "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+  "via": "direct"
+ },
+ {
+  "added": 3,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-21",
+  "detected": "2026-12-21",
+  "doc": "controls",
+  "excerpts": [
+   "I opted out of model training.",
+   "Does OpenAI train on derivatives of my conversations, such as synthetic data based on my conversations?",
+   "When we say we don't use your content to improve our models, that includes both new conversations and any derivatives of them, such as model generated data that is based on your conversations, or chains of thought generated from them."
+  ],
+  "id": "2026-12-21-chatgpt-controls",
+  "quotes_checked": 5,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Data controls in ChatGPT",
+  "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-21",
+  "detected": "2026-12-21",
+  "doc": "temporary",
+  "excerpts": [
+   "On ChatGPT Plus, you can now use Chat and Work together on web, mobile, and desktop."
+  ],
+  "id": "2026-12-21-chatgpt-temporary",
+  "quotes_checked": 2,
+  "quotes_missing": [],
+  "removed": 2,
+  "title": "Temporary Chat FAQ",
+  "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+  "via": "direct"
+ },
+ {
+  "added": 0,
+  "app": "claude",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-21",
+  "detected": "2026-12-21",
+  "doc": "incognito",
+  "excerpts": [],
+  "id": "2026-12-21-claude-incognito",
+  "quotes_checked": 3,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Using incognito chats",
+  "url": "https://support.claude.com/en/articles/12260368-using-incognito-chats",
+  "via": "direct"
+ },
+ {
+  "added": 30,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-21",
+  "detected": "2026-12-21",
+  "doc": "hub",
+  "excerpts": [
+   "What happens to my data when I use the new Google Messages connected app?",
+   "If you're an eligible user and choose to connect Google Messages in Android beta on your Android phone (off by default):",
+   "Your eligible sent and received messages on your Android phone are encrypted on your device and synced to Google's Private AI Compute.",
+   "Gemini can receive data based on your messages from Private AI Compute to help respond to you."
+  ],
+  "id": "2026-12-21-gemini-hub",
+  "quotes_checked": 13,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Gemini Apps Privacy Hub",
+  "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+  "via": "direct"
+ },
+ {
+  "added": 5,
+  "app": "gemini",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-21",
+  "detected": "2026-12-21",
+  "doc": "activity",
+  "excerpts": [
+   "Deleting Gemini history doesn't delete data stored in your Connected Apps or disconnect them from Gemini.",
+   "Also, disconnecting a Connected App (or deleting data in that app) doesn't delete information already saved in your Gemini History.",
+   "For example, if you connected Google Messages in Android beta, deleting your Gemini history removes past chats that used your messages, but doesn't delete your texts in Google Messages or your synced data in Private AI Compute.",
+   "Learn more about disconnecting apps and deleting your data and how to manage your Google Messages data."
+  ],
+  "id": "2026-12-21-gemini-activity",
+  "quotes_checked": 5,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Manage & delete your history in Gemini Apps",
+  "url": "https://support.google.com/gemini/answer/13278892?hl=en",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "perplexity",
+  "archive_url": "https://web.archive.org/web/20261219191131/https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
+  "capture": "20261219191131",
+  "date": "2026-12-19",
+  "detected": "2026-12-21",
+  "doc": "collection",
+  "excerpts": [
+   "Fetch the complete documentation index at: /help-center/llms.txt"
+  ],
+  "id": "2026-12-19-perplexity-collection",
+  "quotes_checked": 7,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Data Collection at Perplexity",
+  "url": "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
+  "via": "wayback"
+ },
+ {
+  "added": 3,
+  "app": "perplexity",
+  "archive_url": "https://web.archive.org/web/20261217230913/https://www.perplexity.ai/help-center/en/articles/10354963-are-third-party-model-providers-training-on-my-data",
+  "capture": "20261217230913",
+  "date": "2026-12-17",
+  "detected": "2026-12-21",
+  "doc": "providers",
+  "excerpts": [
+   "Providers may keep data for a limited time for safety and abuse monitoring, as their terms allow.",
+   "Zero data retention is available only for eligible Enterprise customers.",
+   "Last modified on December 14, 2026"
+  ],
+  "id": "2026-12-17-perplexity-providers",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 2,
+  "title": "Are third-party model providers training on my data?",
+  "url": "https://www.perplexity.ai/help-center/en/articles/10354963-are-third-party-model-providers-training-on-my-data",
+  "via": "wayback"
  }
 ]

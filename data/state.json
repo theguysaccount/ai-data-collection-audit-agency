@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-17T14:43:13Z",
+ "checked": "2026-12-21T17:08:50Z",
  "docs": {
   "chatgpt/consumer-faq": {
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-11",
-   "checked": "2026-12-17T14:28:36Z",
+   "checked": "2026-12-21T16:58:38Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:36Z",
+   "last_ok": "2026-12-21T16:58:38Z",
    "note": "",
    "status": "ok",
    "url": "https://help.openai.com/en/articles/7039943-data-usage-for-consumer-services-faq",
@@ -17,22 +17,22 @@
   "chatgpt/controls": {
    "archive_url": "",
    "capture": "",
-   "changed": "2026-12-11",
-   "checked": "2026-12-17T14:28:32Z",
+   "changed": "2026-12-21",
+   "checked": "2026-12-21T16:58:34Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:32Z",
+   "last_ok": "2026-12-21T16:58:34Z",
    "note": "",
    "status": "ok",
    "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
    "via": "direct",
-   "words": 1175
+   "words": 1238
   },
   "chatgpt/privacy": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:28:27Z",
+   "checked": "2026-12-21T16:58:29Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:27Z",
+   "last_ok": "2026-12-21T16:58:29Z",
    "note": "",
    "status": "ok",
    "url": "https://openai.com/policies/us-privacy-policy/",
@@ -42,35 +42,35 @@
   "chatgpt/temporary": {
    "archive_url": "",
    "capture": "",
-   "changed": "2026-12-17",
-   "checked": "2026-12-17T14:28:40Z",
+   "changed": "2026-12-21",
+   "checked": "2026-12-21T16:58:43Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:40Z",
+   "last_ok": "2026-12-21T16:58:43Z",
    "note": "",
    "status": "ok",
    "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
    "via": "direct",
-   "words": 950
+   "words": 943
   },
   "chatgpt/training": {
    "archive_url": "",
    "capture": "",
-   "changed": "2026-11-26",
-   "checked": "2026-12-17T14:28:30Z",
+   "changed": "2026-12-21",
+   "checked": "2026-12-21T16:58:32Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:30Z",
+   "last_ok": "2026-12-21T16:58:32Z",
    "note": "",
    "status": "ok",
    "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
    "via": "direct",
-   "words": 693
+   "words": 756
   },
   "claude/ads": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:28:59Z",
+   "checked": "2026-12-21T16:59:02Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:59Z",
+   "last_ok": "2026-12-21T16:59:02Z",
    "note": "",
    "status": "ok",
    "url": "https://www.anthropic.com/news/claude-is-a-space-to-think",
@@ -80,9 +80,9 @@
   "claude/commercial": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:28:59Z",
+   "checked": "2026-12-21T16:59:01Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:59Z",
+   "last_ok": "2026-12-21T16:59:01Z",
    "note": "",
    "status": "ok",
    "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
@@ -92,23 +92,23 @@
   "claude/incognito": {
    "archive_url": "",
    "capture": "",
-   "changed": "2026-12-17",
-   "checked": "2026-12-17T14:28:55Z",
+   "changed": "2026-12-21",
+   "checked": "2026-12-21T16:58:57Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:55Z",
+   "last_ok": "2026-12-21T16:58:57Z",
    "note": "",
    "status": "ok",
    "url": "https://support.claude.com/en/articles/12260368-using-incognito-chats",
    "via": "direct",
-   "words": 713
+   "words": 706
   },
   "claude/privacy": {
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-11",
-   "checked": "2026-12-17T14:28:44Z",
+   "checked": "2026-12-21T16:58:47Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:44Z",
+   "last_ok": "2026-12-21T16:58:47Z",
    "note": "",
    "status": "ok",
    "url": "https://www.anthropic.com/legal/privacy",
@@ -118,9 +118,9 @@
   "claude/protection": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:28:53Z",
+   "checked": "2026-12-21T16:58:55Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:53Z",
+   "last_ok": "2026-12-21T16:58:55Z",
    "note": "",
    "status": "ok",
    "url": "https://privacy.claude.com/en/articles/10458704-how-does-anthropic-protect-the-personal-data-of-claude-users",
@@ -130,9 +130,9 @@
   "claude/retention": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:28:49Z",
+   "checked": "2026-12-21T16:58:51Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:49Z",
+   "last_ok": "2026-12-21T16:58:51Z",
    "note": "",
    "status": "ok",
    "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
@@ -142,9 +142,9 @@
   "claude/settings": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:28:51Z",
+   "checked": "2026-12-21T16:58:53Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:51Z",
+   "last_ok": "2026-12-21T16:58:53Z",
    "note": "",
    "status": "ok",
    "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
@@ -154,9 +154,9 @@
   "claude/training": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:28:47Z",
+   "checked": "2026-12-21T16:58:49Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:47Z",
+   "last_ok": "2026-12-21T16:58:49Z",
    "note": "",
    "status": "ok",
    "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
@@ -167,9 +167,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-11-26",
-   "checked": "2026-12-17T14:28:59Z",
+   "checked": "2026-12-21T16:59:02Z",
    "error": "",
-   "last_ok": "2026-12-17T14:28:59Z",
+   "last_ok": "2026-12-21T16:59:02Z",
    "note": "",
    "status": "ok",
    "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history",
@@ -180,9 +180,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-11-26",
-   "checked": "2026-12-17T14:29:01Z",
+   "checked": "2026-12-21T16:59:04Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:01Z",
+   "last_ok": "2026-12-21T16:59:04Z",
    "note": "",
    "status": "ok",
    "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls",
@@ -192,9 +192,9 @@
   "copilot/privacy": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:29:05Z",
+   "checked": "2026-12-21T16:59:08Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:05Z",
+   "last_ok": "2026-12-21T16:59:08Z",
    "note": "",
    "status": "ok",
    "url": "https://www.microsoft.com/en-us/privacy/privacystatement",
@@ -204,9 +204,9 @@
   "copilot/state": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:29:08Z",
+   "checked": "2026-12-21T16:59:10Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:08Z",
+   "last_ok": "2026-12-21T16:59:10Z",
    "note": "",
    "status": "ok",
    "url": "https://www.microsoft.com/en-us/privacy/usstateprivacynotice",
@@ -217,9 +217,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-11-26",
-   "checked": "2026-12-17T14:29:04Z",
+   "checked": "2026-12-21T16:59:06Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:04Z",
+   "last_ok": "2026-12-21T16:59:06Z",
    "note": "",
    "status": "ok",
    "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/young-people",
@@ -229,9 +229,9 @@
   "deepseek/privacy": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:29:10Z",
+   "checked": "2026-12-21T16:59:12Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:10Z",
+   "last_ok": "2026-12-21T16:59:12Z",
    "note": "",
    "status": "ok",
    "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
@@ -241,9 +241,9 @@
   "deepseek/training": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:29:12Z",
+   "checked": "2026-12-21T16:59:15Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:12Z",
+   "last_ok": "2026-12-21T16:59:15Z",
    "note": "",
    "status": "ok",
    "url": "https://cdn.deepseek.com/policies/en-US/model-algorithm-disclosure.html",
@@ -253,23 +253,23 @@
   "gemini/activity": {
    "archive_url": "",
    "capture": "",
-   "changed": "2026-12-15",
-   "checked": "2026-12-17T14:29:16Z",
+   "changed": "2026-12-21",
+   "checked": "2026-12-21T16:59:19Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:16Z",
+   "last_ok": "2026-12-21T16:59:19Z",
    "note": "",
    "status": "ok",
    "url": "https://support.google.com/gemini/answer/13278892?hl=en",
    "via": "direct",
-   "words": 1047
+   "words": 1161
   },
   "gemini/chats": {
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-15",
-   "checked": "2026-12-17T14:29:18Z",
+   "checked": "2026-12-21T16:59:21Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:18Z",
+   "last_ok": "2026-12-21T16:59:21Z",
    "note": "",
    "status": "ok",
    "url": "https://support.google.com/gemini/answer/13275745?hl=en",
@@ -279,23 +279,23 @@
   "gemini/hub": {
    "archive_url": "",
    "capture": "",
-   "changed": "2026-12-15",
-   "checked": "2026-12-17T14:29:14Z",
+   "changed": "2026-12-21",
+   "checked": "2026-12-21T16:59:17Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:14Z",
+   "last_ok": "2026-12-21T16:59:17Z",
    "note": "",
    "status": "ok",
    "url": "https://support.google.com/gemini/answer/13594961?hl=en",
    "via": "direct",
-   "words": 10965
+   "words": 11531
   },
   "gemini/privacy": {
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-11",
-   "checked": "2026-12-17T14:29:20Z",
+   "checked": "2026-12-21T16:59:23Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:20Z",
+   "last_ok": "2026-12-21T16:59:23Z",
    "note": "",
    "status": "ok",
    "url": "https://policies.google.com/privacy?hl=en-US&gl=US",
@@ -306,9 +306,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-11-30",
-   "checked": "2026-12-17T14:29:25Z",
+   "checked": "2026-12-21T16:59:27Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:25Z",
+   "last_ok": "2026-12-21T16:59:27Z",
    "note": "",
    "status": "ok",
    "url": "https://x.ai/legal/faq",
@@ -319,9 +319,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-15",
-   "checked": "2026-12-17T14:29:23Z",
+   "checked": "2026-12-21T16:59:25Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:23Z",
+   "last_ok": "2026-12-21T16:59:25Z",
    "note": "",
    "status": "ok",
    "url": "https://x.ai/legal/privacy-policy",
@@ -331,9 +331,9 @@
   "mistral/delete": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:29:35Z",
+   "checked": "2026-12-21T16:59:38Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:35Z",
+   "last_ok": "2026-12-21T16:59:38Z",
    "note": "",
    "status": "ok",
    "url": "https://help.mistral.ai/en/articles/347613-can-i-delete-a-chat-conversation",
@@ -344,9 +344,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-04",
-   "checked": "2026-12-17T14:29:37Z",
+   "checked": "2026-12-21T16:59:40Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:37Z",
+   "last_ok": "2026-12-21T16:59:40Z",
    "note": "",
    "status": "ok",
    "url": "https://help.mistral.ai/en/collections/789629-vibe",
@@ -357,9 +357,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-11",
-   "checked": "2026-12-17T14:29:33Z",
+   "checked": "2026-12-21T16:59:36Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:33Z",
+   "last_ok": "2026-12-21T16:59:36Z",
    "note": "",
    "status": "ok",
    "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
@@ -370,9 +370,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-04",
-   "checked": "2026-12-17T14:29:27Z",
+   "checked": "2026-12-21T16:59:29Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:27Z",
+   "last_ok": "2026-12-21T16:59:29Z",
    "note": "",
    "status": "ok",
    "url": "https://legal.mistral.ai/terms/privacy-policy",
@@ -383,9 +383,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-11",
-   "checked": "2026-12-17T14:29:31Z",
+   "checked": "2026-12-21T16:59:34Z",
    "error": "",
-   "last_ok": "2026-12-17T14:29:31Z",
+   "last_ok": "2026-12-21T16:59:34Z",
    "note": "",
    "status": "ok",
    "url": "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models",
@@ -393,11 +393,12 @@
    "words": 400
   },
   "perplexity/collection": {
-   "archive_url": "https://web.archive.org/web/20261211160100/https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
-   "capture": "20261211160100",
-   "checked": "2026-12-17T14:30:03Z",
+   "archive_url": "https://web.archive.org/web/20261219191131/https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
+   "capture": "20261219191131",
+   "changed": "2026-12-19",
+   "checked": "2026-12-21T16:59:52Z",
    "error": "",
-   "last_ok": "2026-12-11T16:01:00Z",
+   "last_ok": "2026-12-19T19:11:31Z",
    "note": "the live page refuses automated readers (HTTP 403)",
    "status": "ok",
    "url": "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
@@ -407,7 +408,7 @@
   "perplexity/incognito": {
    "archive_url": "https://web.archive.org/web/20261207215004/https://www.perplexity.ai/help-center/en/articles/12639758-incognito-mode-troubleshooting",
    "capture": "20261207215004",
-   "checked": "2026-12-17T14:42:58Z",
+   "checked": "2026-12-21T17:05:11Z",
    "error": "",
    "last_ok": "2026-12-07T21:50:04Z",
    "note": "the live page refuses automated readers (HTTP 403); showing the last good read",
@@ -419,8 +420,8 @@
   "perplexity/privacy": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-17T14:29:39Z",
-   "error": "the live page refuses automated readers (HTTP 403); no newer archived copy; last good read 25 days ago",
+   "checked": "2026-12-21T16:59:42Z",
+   "error": "the live page refuses automated readers (HTTP 403); no newer archived copy; last good read 29 days ago",
    "last_ok": "2026-11-22T20:30:11Z",
    "note": "the live page refuses automated readers (HTTP 403); showing the last good read",
    "status": "unreachable",
@@ -429,22 +430,23 @@
    "words": 5076
   },
   "perplexity/providers": {
-   "archive_url": "https://web.archive.org/web/20261213212710/https://www.perplexity.ai/help-center/en/articles/10354963-are-third-party-model-providers-training-on-my-data",
-   "capture": "20261213212710",
-   "checked": "2026-12-17T14:38:46Z",
+   "archive_url": "https://web.archive.org/web/20261217230913/https://www.perplexity.ai/help-center/en/articles/10354963-are-third-party-model-providers-training-on-my-data",
+   "capture": "20261217230913",
+   "changed": "2026-12-17",
+   "checked": "2026-12-21T17:05:06Z",
    "error": "",
-   "last_ok": "2026-12-13T21:27:10Z",
+   "last_ok": "2026-12-17T23:09:13Z",
    "note": "the live page refuses automated readers (HTTP 403)",
    "status": "ok",
    "url": "https://www.perplexity.ai/help-center/en/articles/10354963-are-third-party-model-providers-training-on-my-data",
    "via": "wayback",
-   "words": 141
+   "words": 146
   },
   "perplexity/retention": {
    "archive_url": "https://web.archive.org/web/20261207215006/https://www.perplexity.ai/help-center/en/articles/10354873-how-long-does-perplexity-retain-my-search-history-profile-data-and-personal-information",
    "capture": "20261207215006",
    "changed": "2026-12-07",
-   "checked": "2026-12-17T14:34:18Z",
+   "checked": "2026-12-21T16:59:57Z",
    "error": "",
    "last_ok": "2026-12-07T21:50:06Z",
    "note": "the live page refuses automated readers (HTTP 403); showing the last good read",
@@ -456,7 +458,7 @@
   "perplexity/self-serve": {
    "archive_url": "https://web.archive.org/web/20261214062519/https://www.perplexity.ai/hub/legal/self-serve-data-options",
    "capture": "20261214062519",
-   "checked": "2026-12-17T14:34:33Z",
+   "checked": "2026-12-21T17:02:30Z",
    "error": "",
    "last_ok": "2026-12-14T06:25:19Z",
    "note": "the live page refuses automated readers (HTTP 403); showing the last good read",
@@ -466,25 +468,25 @@
    "words": 718
   }
  },
- "last_run_ok": "2026-12-17T14:43:13Z",
+ "last_run_ok": "2026-12-21T17:08:50Z",
  "quotes": {
   "04037c8591b132": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "047c51bd746f11": {
    "app": "copilot",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "08a7d888abc888": {
    "app": "claude",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "0a77bf9225c0f8": {
    "app": "perplexity",
@@ -496,7 +498,7 @@
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "0c900b27dfc08c": {
    "app": "perplexity",
@@ -508,7 +510,7 @@
    "app": "gemini",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "0f767f8461b3f2": {
    "app": "chatgpt",
@@ -528,31 +530,31 @@
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "183b2bb9fca41c": {
    "app": "claude",
    "doc": "settings",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "1a1d48ba22149b": {
    "app": "perplexity",
    "doc": "collection",
    "found": true,
-   "last_found": "2026-12-11"
+   "last_found": "2026-12-19"
   },
   "1d6c580da524ca": {
    "app": "claude",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "223ba357de833e": {
    "app": "claude",
    "doc": "protection",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "2329b1791dc993": {
    "app": "perplexity",
@@ -564,109 +566,109 @@
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "25c871d8ebb900": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "25df672e56d35d": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "28c8794a7c0c81": {
    "app": "mistral",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "2ac0ddcbdc3340": {
    "app": "copilot",
    "doc": "young",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "2d13ee428132a5": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "2f09fad74dc5f5": {
    "app": "deepseek",
    "doc": "training",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "307a52a8ab4b5d": {
    "app": "mistral",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "31136a9bf3671b": {
    "app": "grok",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "33c80b12e19d6a": {
    "app": "copilot",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "34d5d6ac6dceda": {
    "app": "perplexity",
    "doc": "collection",
    "found": true,
-   "last_found": "2026-12-11"
+   "last_found": "2026-12-19"
   },
   "36dedaaca0283c": {
    "app": "mistral",
    "doc": "delete",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "37255d61fd78d9": {
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "388f59fb227767": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "394358e8b34c42": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "39e4f75676ad78": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "3a420ea7c3772f": {
    "app": "copilot",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "3ac46ec25404ff": {
    "app": "gemini",
    "doc": "activity",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "3c7b3db64b61f8": {
    "app": "perplexity",
@@ -678,55 +680,55 @@
    "app": "chatgpt",
    "doc": "temporary",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "3f8dfd0f14fd1b": {
    "app": "claude",
    "doc": "incognito",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "3fe6889f067477": {
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "41d3b3095d1ecf": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "4392fc0c22c57c": {
    "app": "perplexity",
    "doc": "collection",
    "found": true,
-   "last_found": "2026-12-11"
+   "last_found": "2026-12-19"
   },
   "47ae61895e7d1a": {
    "app": "claude",
    "doc": "commercial",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "4982d3dd60ac7e": {
    "app": "copilot",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "4b0bfb14299330": {
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "4cf2687f6c2eae": {
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "4f5a3cd3d8634c": {
    "app": "perplexity",
@@ -738,25 +740,25 @@
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "5235e0e891b353": {
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "54211739052482": {
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "543a6cf10c9f68": {
    "app": "gemini",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "5686f834181be6": {
    "app": "mistral",
@@ -769,49 +771,49 @@
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "59bded667824c7": {
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "59ecc25301ffaf": {
    "app": "gemini",
    "doc": "activity",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "5a5697f16c7b94": {
    "app": "copilot",
    "doc": "activity",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "5d435ee80cde22": {
    "app": "chatgpt",
    "doc": "training",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "60ce535808a270": {
    "app": "claude",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "644140f3e57122": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "64cc5f3eba91a7": {
    "app": "chatgpt",
    "doc": "training",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "65dd427694a9d8": {
    "app": "perplexity",
@@ -823,19 +825,19 @@
    "app": "chatgpt",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "697b5f308e64dc": {
    "app": "mistral",
    "doc": "opt-out",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "6a624419d1d9db": {
    "app": "copilot",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "6cf579ccf2545e": {
    "app": "gemini",
@@ -848,13 +850,13 @@
    "app": "claude",
    "doc": "retention",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "6fe27e5f86ce0e": {
    "app": "perplexity",
    "doc": "collection",
    "found": true,
-   "last_found": "2026-12-11"
+   "last_found": "2026-12-19"
   },
   "7155aeaec0af66": {
    "app": "chatgpt",
@@ -867,55 +869,55 @@
    "app": "copilot",
    "doc": "state",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "7224a5b6824103": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "726ade3da54790": {
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "7349cfc808c1b3": {
    "app": "claude",
    "doc": "settings",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "73ba883d83af25": {
    "app": "mistral",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "74afa7ce6338c4": {
    "app": "deepseek",
    "doc": "training",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "75077ee643ed3c": {
    "app": "claude",
    "doc": "incognito",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "75f8a69ed377ae": {
    "app": "claude",
    "doc": "training",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "795bcfd3598cdf": {
    "app": "copilot",
    "doc": "young",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "7b4ad996a0921d": {
    "app": "perplexity",
@@ -927,73 +929,73 @@
    "app": "claude",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "809e7908d8ce54": {
    "app": "copilot",
    "doc": "activity",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "81286072100d23": {
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "81e6efaa1b2acf": {
    "app": "claude",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "87ad848a5fe6ad": {
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "880f49dcd35e48": {
    "app": "mistral",
    "doc": "delete",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "8b84df433f372a": {
    "app": "gemini",
    "doc": "chats",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "8ec059d600c9b3": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "90f1c347a002cf": {
    "app": "copilot",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "9350a958378929": {
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "9489c0d34515c5": {
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "966eb0012f08bf": {
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "970a570a54918e": {
    "app": "perplexity",
@@ -1018,49 +1020,49 @@
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "a15abf2f122e33": {
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "a46f69c041eb97": {
    "app": "copilot",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "a4cee0deb1f579": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "a819b058bc0563": {
    "app": "mistral",
    "doc": "training",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "a8d5c70cb37c05": {
    "app": "claude",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "a9059fdff16292": {
    "app": "perplexity",
    "doc": "collection",
    "found": true,
-   "last_found": "2026-12-11"
+   "last_found": "2026-12-19"
   },
   "ab008513e94dcf": {
    "app": "mistral",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "ad2409adf3e892": {
    "app": "perplexity",
@@ -1072,37 +1074,37 @@
    "app": "mistral",
    "doc": "opt-out",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "b2711986cd856d": {
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "b2b21f1c7e7f92": {
    "app": "claude",
    "doc": "retention",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "b407c2aaefc09f": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "b58bce0d960d58": {
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "b8618cd9dde956": {
    "app": "gemini",
    "doc": "activity",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "b8f48d1303cc5c": {
    "app": "gemini",
@@ -1115,115 +1117,115 @@
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "b9544dbdef7222": {
    "app": "perplexity",
    "doc": "collection",
    "found": true,
-   "last_found": "2026-12-11"
+   "last_found": "2026-12-19"
   },
   "baecb85a6321a3": {
    "app": "mistral",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "bb1442ee151009": {
    "app": "claude",
    "doc": "retention",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "bc7e5a64cab567": {
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "bf32d2a82a76ec": {
    "app": "copilot",
    "doc": "activity",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "c04e5a07eb3340": {
    "app": "grok",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "c2d1f71dd48f87": {
    "app": "mistral",
    "doc": "training",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "c4ed51b1639b70": {
    "app": "claude",
    "doc": "settings",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "c750d73c305c25": {
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "c78b797472b8be": {
    "app": "claude",
    "doc": "protection",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "c819e07fe2ea3e": {
    "app": "gemini",
    "doc": "activity",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "c9d66199df1122": {
    "app": "claude",
    "doc": "protection",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "cc0c1b0bae3f5e": {
    "app": "mistral",
    "doc": "opt-out",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "cf6948aaf331ec": {
    "app": "chatgpt",
    "doc": "temporary",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "cf712f5994126d": {
    "app": "claude",
    "doc": "incognito",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "d1f4a50eebffaa": {
    "app": "copilot",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "d38b7d759b9770": {
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "d9fff4670c1581": {
    "app": "copilot",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "dc4528d93a0abf": {
    "app": "grok",
@@ -1236,37 +1238,37 @@
    "app": "chatgpt",
    "doc": "consumer-faq",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "de672459f625b7": {
    "app": "chatgpt",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "e2ab58ae57a233": {
    "app": "copilot",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "e3b03338d59011": {
    "app": "chatgpt",
    "doc": "training",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "e4d4bcf4cacbbb": {
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "e7af523773dfc6": {
    "app": "perplexity",
    "doc": "providers",
    "found": true,
-   "last_found": "2026-12-13"
+   "last_found": "2026-12-17"
   },
   "e83ffddbdf7e5e": {
    "app": "gemini",
@@ -1279,7 +1281,7 @@
    "app": "chatgpt",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "e906d8d304d51b": {
    "app": "gemini",
@@ -1292,79 +1294,79 @@
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "ee086a6d145a6a": {
    "app": "perplexity",
    "doc": "collection",
    "found": true,
-   "last_found": "2026-12-11"
+   "last_found": "2026-12-19"
   },
   "ee139752615717": {
    "app": "claude",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "eed6283298c711": {
    "app": "mistral",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "f0853f1f310f54": {
    "app": "chatgpt",
    "doc": "training",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "f2aced849bce0b": {
    "app": "copilot",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "f4ed662c639fc7": {
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "f56c2b805b42e8": {
    "app": "claude",
    "doc": "ads",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "f712cb33e60bcf": {
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "f9a2672fe342fe": {
    "app": "deepseek",
    "doc": "privacy",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "f9a2ba4c81da5e": {
    "app": "chatgpt",
    "doc": "controls",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "fc34cc5f48fb28": {
    "app": "gemini",
    "doc": "hub",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   },
   "fed098415f81d2": {
    "app": "mistral",
    "doc": "help-vibe",
    "found": true,
-   "last_found": "2026-12-17"
+   "last_found": "2026-12-21"
   }
  }
 }
