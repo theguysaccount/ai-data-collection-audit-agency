@@ -4,7 +4,7 @@
  "maker": "Mistral AI",
  "kind": "Chat assistant (formerly Le Chat)",
  "scope": "Vibe, Mistral AI's chat assistant (formerly Le Chat), on Free, Pro and Student plans, as described in Mistral AI's privacy policy and help center. Enterprise plans follow different terms.",
- "reviewed": "2026-11-22",
+ "reviewed": "2026-12-23",
  "documents": {
   "privacy": {
    "title": "Mistral AI Privacy Policy",
@@ -40,13 +40,9 @@
     {
      "doc": "opt-out",
      "quote": "Under the Privacy section, disable the toggle labelled Allow your interactions to be used to train our models."
-    },
-    {
-     "doc": "training",
-     "quote": "Exception for Labs and Public Preview models: the training opt-out does not apply to Labs and Public Preview models, whichever subscription plan you adhere to."
     }
    ],
-   "note": "Mistral AI says the opt-out does not apply to its Labs and Public Preview models, and that feedback you send with a thumbs up or down may be used to improve its models."
+   "note": "Mistral AI says feedback you send with a thumbs up or down may be used to improve its models."
   },
   "retention": {
    "answer": "specific",
@@ -163,7 +159,6 @@
    }
   ],
   "caveats": [
-   "Mistral AI says the opt-out does not apply to Labs and Public Preview models.",
    "Rating a response with a thumbs up or down and adding a comment allows Mistral AI to use that exchange to improve its models."
   ]
  }
