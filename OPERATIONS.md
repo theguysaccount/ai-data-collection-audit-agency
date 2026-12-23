@@ -41,6 +41,20 @@ Schedule check at launch: on 22 Nov 2026 the weekly self-test and the policy che
 
 Rules the tests enforce: every criterion answered with a rubric answer; every answer other than "not stated" cites a passage; every listed document is quoted; no loaded words (spy, illegal, deceptive, steal and so on) in our own prose. Rules they can't enforce: summaries say what the company *says*, never what it does; quote the shortest passage that carries the claim; prefer policy and help pages over marketing pages (they churn).
 
+## Reviewing from outside the United States
+
+The pages here describe the US version of each source. Before you read a source, check where your machine reaches the web from:
+
+```
+curl -s https://www.cloudflare.com/cdn-cgi/trace | sed -n 's/^loc=//p'
+```
+
+If the answer is not `US`:
+
+- Never run `pipeline.check` without `--offline`. It would save another country's version of each page as the record.
+- Treat every page you read as possibly a different version from the one this site describes.
+- After you push, start the check on GitHub with `gh workflow run check.yml`. It reads from the US or does nothing, and its log says which. If it ran outside the US, start it again. When a US run has finished, confirm that it found every quote, and take back any quote it did not find.
+
 ## Keys Jack can turn later
 
 Nothing below is needed for the site to work.
