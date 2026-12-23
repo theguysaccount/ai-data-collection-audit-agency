@@ -4,10 +4,10 @@
  "maker": "SpaceXSI",
  "kind": "Chat assistant",
  "scope": "The Grok mobile app and the Grok.com website with a signed-in account, as described in the company's privacy policy and consumer FAQ. Grok inside X follows X's settings and help pages.",
- "reviewed": "2026-11-22",
+ "reviewed": "2026-12-23",
  "documents": {
-  "privacy": {"title": "Grok Privacy Policy", "url": "https://x.ai/legal/privacy-policy"},
-  "faq": {"title": "Grok Consumer FAQs", "url": "https://x.ai/legal/faq"}
+  "privacy": {"title": "Grok Privacy Policy", "url": "https://spacexsi.com/legal/privacy-policy"},
+  "faq": {"title": "Grok Consumer FAQs", "url": "https://spacexsi.com/legal/faq"}
  },
  "answers": {
   "training": {
@@ -45,9 +45,10 @@
   },
   "ads_sale": {
    "answer": "not_stated",
-   "summary": "The documents we read do not say whether personal data is sold. The privacy policy says cookies and similar technologies may be used to deliver targeted advertising.",
+   "summary": "The documents we read do not say whether personal data is sold. The privacy policy says cookies and similar technologies may be used to deliver targeted advertising, and that a visitor identifier may be shared with Anysphere when advertising and analytics cookies are on and you download the Grok Bot desktop app from grok.com.",
    "evidence": [
-    {"doc": "privacy", "quote": "Deliver relevant content and targeted advertising;"}
+    {"doc": "privacy", "quote": "Deliver relevant content and targeted advertising;"},
+    {"doc": "privacy", "quote": "If advertising (Targeting) and analytics (Performance) cookies are both on for grok.com and you then download the Grok Bot desktop app there, we may share the visitor identifier that grok.com stores in your browser with Anysphere"}
    ]
   },
   "private_mode": {
@@ -62,7 +63,7 @@
    "answer": "dated_with_history",
    "summary": "The policy shows the date it was last updated and links to the previous version.",
    "evidence": [
-    {"doc": "privacy", "quote": "Last Updated: October 27, 2026 (previous version)"}
+    {"doc": "privacy", "quote": "Last Updated: December 11, 2026 (previous version)"}
    ]
   }
  },

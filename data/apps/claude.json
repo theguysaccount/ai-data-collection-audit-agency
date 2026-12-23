@@ -4,7 +4,7 @@
  "maker": "Anthropic",
  "kind": "Chat assistant",
  "scope": "Consumer plans (Free, Pro and Max), as described in Anthropic's privacy policy, privacy center and help center.",
- "reviewed": "2026-11-22",
+ "reviewed": "2026-12-23",
  "documents": {
   "privacy": {
    "title": "Anthropic Privacy Policy",
@@ -54,10 +54,10 @@
     },
     {
      "doc": "privacy",
-     "quote": "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms)."
+     "quote": "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations or account are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms)."
     }
    ],
-   "note": "Anthropic says chats flagged for safety review, and chats you report through feedback, may be used for model improvement even after you opt out."
+   "note": "Anthropic says it will use chats for model improvement even after you opt out when your conversations or account are flagged for safety review, or when you report the material through feedback."
   },
   "retention": {
    "answer": "specific",
@@ -151,7 +151,7 @@
    "evidence": [
     {
      "doc": "privacy",
-     "quote": "Effective Sep 10, 2026"
+     "quote": "Effective Dec 10, 2026"
     },
     {
      "doc": "privacy",
@@ -212,7 +212,7 @@
   ],
   "caveats": [
    "Anthropic says data already used in training that has started, or in models already trained, stays in them.",
-   "Chats flagged for safety review, and chats you report through feedback, may still be used."
+   "Chats may still be used when your conversations or account are flagged for safety review, or when you report them through feedback."
   ]
  }
 }

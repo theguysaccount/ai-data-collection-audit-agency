@@ -4,7 +4,7 @@
  "maker": "Microsoft",
  "kind": "Chat assistant",
  "scope": "The updated Microsoft Copilot app (web, desktop and mobile) used with a personal Microsoft account. Microsoft says its older app follows a separate FAQ, and that work and school accounts follow different terms.",
- "reviewed": "2026-11-10",
+ "reviewed": "2026-12-23",
  "documents": {
   "activity": {"title": "Microsoft Copilot for individuals: your activity history", "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history"},
   "controls": {"title": "Microsoft Copilot for individuals: your privacy controls and choices", "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls"},

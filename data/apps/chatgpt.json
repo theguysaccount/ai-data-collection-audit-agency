@@ -4,7 +4,7 @@
  "maker": "OpenAI",
  "kind": "Chat assistant",
  "scope": "Personal plans (Free, Go, Plus and Pro), as described in OpenAI's United States privacy policy and help center.",
- "reviewed": "2026-11-22",
+ "reviewed": "2026-12-23",
  "documents": {
   "privacy": {
    "title": "OpenAI Privacy Policy (United States)",
@@ -155,14 +155,14 @@
  "opt_out": {
   "summary": "Turn off \"Improve the model for everyone\" in ChatGPT's settings, or use OpenAI's Privacy Portal.",
   "steps": [
-   "Open your account menu and select Settings.",
+   "Open your profile menu and select Settings.",
    "Select Data controls.",
    "Select \"Improve the model for everyone\" and turn it off."
   ],
   "evidence": [
    {
     "doc": "controls",
-    "quote": "Select Improve the model for everyone, turn it off, and select Done."
+    "quote": "Turn off Improve the model for everyone."
    },
    {
     "doc": "controls",
@@ -174,7 +174,11 @@
    },
    {
     "doc": "controls",
-    "quote": "During Daybreak sessions on your personal account, we may use content from your interactions to improve our models even when “Improve the model for everyone” is off."
+    "quote": "Daybreak Blue has a separate model improvement setting, similar to the one in ChatGPT. It is on by default, and you can turn it off to opt out of having your Daybreak Blue interactions used to improve our models."
+   },
+   {
+    "doc": "controls",
+    "quote": "For this reason, we may use interactions flagged by our safety classifiers to improve system- and model-level safeguards, including when the setting is off."
    },
    {
     "doc": "controls",
@@ -188,7 +192,8 @@
   "caveats": [
    "Turning the setting off does not delete saved chats.",
    "Sending feedback on a response can still allow that conversation to be used for training.",
-   "OpenAI says content from Trusted Access (Daybreak) sessions may be used even with the setting off, and that voice mode has its own training control."
+   "OpenAI says Daybreak Blue, a Trusted Access program, has its own training setting, on by default, and that interactions its safety classifiers flag may be used to improve safeguards even with that setting off.",
+   "OpenAI says voice mode has its own training control."
   ]
  }
 }

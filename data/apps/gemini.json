@@ -4,7 +4,7 @@
  "maker": "Google",
  "kind": "Chat assistant",
  "scope": "The Gemini app with a personal Google Account, for adults, as described in Google's Gemini Apps Privacy Hub and help pages. Work and school accounts follow different terms.",
- "reviewed": "2026-11-22",
+ "reviewed": "2026-12-23",
  "documents": {
   "hub": {"title": "Gemini Apps Privacy Hub", "url": "https://support.google.com/gemini/answer/13594961?hl=en"},
   "activity": {"title": "Manage & delete your history in Gemini Apps", "url": "https://support.google.com/gemini/answer/13278892?hl=en"},
@@ -14,10 +14,10 @@
  "answers": {
   "training": {
    "answer": "on_with_setting",
-   "summary": "Google says a setting called \"Chat content including text & attachments\" is on by default for adults, and that while it is on, Google uses the content of your future chats to train generative AI models. Turning it off stops this for future chats unless you send feedback.",
+   "summary": "Google says a setting called \"Chat content including text & attachments\" is on by default for adults, and that while it is on, Google uses the content of your chats to train generative AI models. Turning it off stops this for future chats unless you send feedback.",
    "evidence": [
     {"doc": "activity", "quote": "\"Chat content including text & attachments\" is on by default if you are over 18."},
-    {"doc": "hub", "quote": "Google uses the content of your future chats to train generative AI models."},
+    {"doc": "hub", "quote": "Google uses the content of your chats to train generative AI models."},
     {"doc": "hub", "quote": "Your future chats won’t be used to train generative AI models, unless you provide feedback."},
     {"doc": "hub", "quote": "Your Gemini settings don’t control processing of your chats to create anonymized data to improve Google services."}
    ],
@@ -27,7 +27,8 @@
    "answer": "specific",
    "summary": "Google says Gemini history is auto-deleted after 18 months by default, adjustable to 3 or 36 months or never. It says chats that human reviewers have looked at are kept for up to three years, even if you delete them.",
    "evidence": [
-    {"doc": "activity", "quote": "By default, your Gemini history older than 18 months is auto-deleted. You can turn off Auto-delete or change the auto-delete period to 3 or 36 months."},
+    {"doc": "activity", "quote": "Gemini history older than 18 months is auto-deleted by default."},
+    {"doc": "activity", "quote": "You can turn off auto-delete or change the auto-delete period to 3 or 36 months."},
     {"doc": "hub", "quote": "Chats reviewed by human reviewers (and related data like your language, device type, location info, or feedback) are not deleted when you delete your history. Instead, they are retained for up to three years."}
    ]
   },
@@ -50,9 +51,10 @@
   },
   "ads_sale": {
    "answer": "no_sale_no_ads",
-   "summary": "Google says Gemini chats are not being used to show you ads, and that it does not sell personal information.",
+   "summary": "Google says that by default Gemini chats are not being used to show you ads, and that it does not sell personal information. It says a coming feature will let eligible users connect Gemini chats to Personal Intelligence in AI Mode in Search, and that connected chats may be used to show ads.",
    "evidence": [
-    {"doc": "hub", "quote": "Your Gemini Apps chats are not being used to show you ads. If this changes, we will clearly communicate it to you."},
+    {"doc": "hub", "quote": "By default, your Gemini Apps chats are not being used to show you ads. If this changes, we will clearly communicate it to you."},
+    {"doc": "hub", "quote": "This means Gemini chats data may also be used to show you ads, which may be personalized depending on your settings."},
     {"doc": "privacy", "quote": "Google does not sell your personal information."}
    ]
   },
@@ -69,7 +71,7 @@
    "answer": "dated_with_history",
    "summary": "Google's privacy policy shows its effective date and links to archived versions.",
    "evidence": [
-    {"doc": "privacy", "quote": "Effective October 16, 2026"},
+    {"doc": "privacy", "quote": "Effective December 10, 2026"},
     {"doc": "privacy", "quote": "We always indicate the date the last changes were published and we offer access to archived versions for your review."}
    ]
   }
@@ -86,7 +88,7 @@
   "summary": "In Gemini's History settings, uncheck \"Chat content including text & uploads\". Turning History off entirely also stops training on future chats unless you send feedback.",
   "steps": [
    "On a computer, go to gemini.google.com.",
-   "At the bottom, open Settings, then History.",
+   "Open Settings, then Gemini History.",
    "Uncheck \"Chat content including text & uploads\" and click Turn off."
   ],
   "evidence": [
