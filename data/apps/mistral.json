@@ -4,6 +4,7 @@
  "maker": "Mistral AI",
  "kind": "Chat assistant (formerly Le Chat)",
  "scope": "Vibe, Mistral AI's chat assistant (formerly Le Chat), on Free, Pro and Student plans, as described in Mistral AI's privacy policy and help center. Enterprise plans follow different terms.",
+ "published": "2026-11-22",
  "reviewed": "2026-12-23",
  "documents": {
   "privacy": {

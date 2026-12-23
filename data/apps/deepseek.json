@@ -4,6 +4,7 @@
  "maker": "Hangzhou DeepSeek Artificial Intelligence",
  "kind": "Chat assistant",
  "scope": "The DeepSeek app and website, as described in DeepSeek's English-language privacy policy and its model training disclosure.",
+ "published": "2026-11-10",
  "reviewed": "2026-11-10",
  "documents": {
   "privacy": {"title": "DeepSeek Privacy Policy", "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html"},

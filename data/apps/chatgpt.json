@@ -4,6 +4,7 @@
  "maker": "OpenAI",
  "kind": "Chat assistant",
  "scope": "Personal plans (Free, Go, Plus and Pro), as described in OpenAI's United States privacy policy and help center.",
+ "published": "2026-11-22",
  "reviewed": "2026-12-23",
  "documents": {
   "privacy": {

@@ -57,6 +57,11 @@ def tday(s: str) -> str:
     return f'<time datetime="{d.isoformat()}">{fmt_day(s)}</time>' if d else ""
 
 
+def published_day(app: dict) -> str:
+    """The day a scorecard was first published. `reviewed` moves with every re-review; `published` never changes."""
+    return app.get("published") or app["reviewed"]
+
+
 def capture_day(stamp: str) -> str:
     return f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]}" if stamp and len(stamp) >= 8 else ""
 
@@ -426,7 +431,7 @@ def page_app(ctx: Ctx, v: dict) -> str:
                     "acceptedAnswer": {"@type": "Answer", "text": o["summary"] + " " + " ".join(o["steps"])}})
     modified = max([app["reviewed"]] + [c["date"] for c in v["events"]])
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": f"{name} privacy scorecard",
-           "description": desc, "datePublished": app["reviewed"], "dateModified": modified,
+           "description": desc, "datePublished": published_day(app), "dateModified": modified,
            "mainEntityOfPage": ctx.url(path), "image": ctx.url(f"og/{v['slug']}.png"),
            "author": {"@type": "Organization", "name": BRAND, "url": ctx.url("")},
            "publisher": {"@type": "Organization", "name": BRAND, "url": ctx.url("")},
@@ -459,7 +464,7 @@ def page_app(ctx: Ctx, v: dict) -> str:
 </section>
 <section class="section" id="changes"><h2>Change history</h2>
 {f'<ul>{ev_rows}</ul>' if ev_rows else '<p>No change to these documents has been detected since monitoring began.</p>'}
-<p class="small">Scorecard first published {tday(app['reviewed'])}. <a href="{pre}changes/">All changes</a> · <a href="{pre}feed.xml">RSS</a></p>
+<p class="small">Scorecard first published {tday(published_day(app))}. <a href="{pre}changes/">All changes</a> · <a href="{pre}feed.xml">RSS</a></p>
 </section>
 <section class="section" id="embed"><h2>Embed this score</h2>
 <p><img src="{pre}embed/{v['slug']}.svg" alt="{E(alt)}" height="20"></p>
@@ -522,7 +527,8 @@ def events_list(ctx: Ctx, pre: str) -> list:
                     "title": f"{names[c['app']]}: “{c['title']}” changed",
                     "link": f"apps/{c['app']}/#changes", "html": html_body})
     for v in ctx.apps:
-        out.append({"date": v["app"]["reviewed"], "id": f"published-{v['slug']}-{v['app']['reviewed']}", "kind": "published",
+        day = published_day(v["app"])
+        out.append({"date": day, "id": f"published-{v['slug']}-{day}", "kind": "published",
                     "app": v["slug"], "title": f"Scorecard published: {v['name']}", "link": f"apps/{v['slug']}/",
                     "html": f"<p>{E(v['name'])} ({E(v['maker'])}) scored {v['points']} of {v['max']} under the rubric, "
                             f"with {v['quote_count']} quoted passages.</p>"})

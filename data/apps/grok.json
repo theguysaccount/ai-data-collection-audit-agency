@@ -4,6 +4,7 @@
  "maker": "SpaceXSI",
  "kind": "Chat assistant",
  "scope": "The Grok mobile app and the Grok.com website with a signed-in account, as described in the company's privacy policy and consumer FAQ. Grok inside X follows X's settings and help pages.",
+ "published": "2026-11-22",
  "reviewed": "2026-12-23",
  "documents": {
   "privacy": {"title": "Grok Privacy Policy", "url": "https://spacexsi.com/legal/privacy-policy"},

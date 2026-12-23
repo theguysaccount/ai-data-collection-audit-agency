@@ -4,6 +4,7 @@
  "maker": "Google",
  "kind": "Chat assistant",
  "scope": "The Gemini app with a personal Google Account, for adults, as described in Google's Gemini Apps Privacy Hub and help pages. Work and school accounts follow different terms.",
+ "published": "2026-11-22",
  "reviewed": "2026-12-23",
  "documents": {
   "hub": {"title": "Gemini Apps Privacy Hub", "url": "https://support.google.com/gemini/answer/13594961?hl=en"},

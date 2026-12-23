@@ -184,6 +184,52 @@ class StateDependentBuild(unittest.TestCase):
         finally:
             b.close()
 
+    def build_with_dates(self, reviewed, published=None):
+        """Build with these dates on the first scorecard: its page, Article data, feed item and change log."""
+        slug = self.app["slug"]
+        path = os.path.join(self.data, "apps", f"{slug}.json")
+        app = json.loads(read(path))
+        app.pop("published", None)
+        app["reviewed"] = reviewed
+        if published:
+            app["published"] = published
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(app, f)
+        b = Built(self.data)
+        try:
+            page = b.page(f"apps/{slug}/index.html")
+            blocks = [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)]
+            flat = [x for block in blocks for x in (block if isinstance(block, list) else [block])]
+            article = next(x for x in flat if x["@type"] == "Article")
+            items = [i for i in ET.fromstring(b.page("feed.xml")).findall("./channel/item")
+                     if i.findtext("guid").startswith(f"published-{slug}-")]
+            self.assertEqual(len(items), 1)
+            log = re.search(r'<li class="ev ev-published"><p class="when"><time datetime="([^"]+)">[^<]*</time></p>'
+                            rf'<h2><a href="\.\./apps/{slug}/">', b.page("changes/index.html")).group(1)
+            sitemap = re.search(rf"/apps/{slug}/</loc><lastmod>([^<]+)</lastmod>", b.page("sitemap.xml")).group(1)
+            return page, article, items[0], log, sitemap
+        finally:
+            b.close()
+
+    def test_a_re_review_keeps_the_first_publication_date(self):
+        page, article, item, log, sitemap = self.build_with_dates("2026-03-09", published="2026-01-05")
+        self.assertIn('first published <time datetime="2026-01-05">5 Jan 2026</time>', page)
+        self.assertIn('Reviewed <time datetime="2026-03-09">9 Mar 2026</time>', page)
+        self.assertEqual(article["datePublished"], "2026-01-05")
+        self.assertEqual(article["dateModified"], "2026-03-09")
+        self.assertEqual(item.findtext("guid"), f"published-{self.app['slug']}-2026-01-05")
+        self.assertIn("05 Jan 2026", item.findtext("pubDate"))
+        self.assertEqual(log, "2026-01-05")
+        self.assertEqual(sitemap, "2026-03-09")
+
+    def test_without_a_published_date_the_review_date_is_used(self):
+        page, article, item, log, _sitemap = self.build_with_dates("2026-03-09")
+        self.assertIn('first published <time datetime="2026-03-09">9 Mar 2026</time>', page)
+        self.assertEqual(article["datePublished"], "2026-03-09")
+        self.assertEqual(item.findtext("guid"), f"published-{self.app['slug']}-2026-03-09")
+        self.assertIn("09 Mar 2026", item.findtext("pubDate"))
+        self.assertEqual(log, "2026-03-09")
+
 
 class Settings(unittest.TestCase):
     def test_custom_domain_is_one_setting(self):

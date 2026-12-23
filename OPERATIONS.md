@@ -35,7 +35,7 @@ Schedule check at launch: on 22 Nov 2026 the weekly self-test and the policy che
 ## Re-reviewing a scorecard (by hand or by the routine)
 
 1. `python3 -m pipeline.grab --refresh --find "<word>" <document URL>` to see the current text.
-2. Edit `data/apps/<app>.json`: answers, summaries ("<Company> says ..."), quotes copied exactly from the text, and set `reviewed` to today.
+2. Edit `data/apps/<app>.json`: answers, summaries ("<Company> says ..."), quotes copied exactly from the text, and set `reviewed` to today. `reviewed` is the date of the last review and `published` never changes.
 3. `python3 -m pipeline.check --only <app>` then `python3 -m pipeline.check --offline --review --only <app>` (fails if any quote isn't found).
 4. `python3 -m unittest discover -s tests`, commit, push. The deploy runs on push.
 
