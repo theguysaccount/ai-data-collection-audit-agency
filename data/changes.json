@@ -1053,5 +1053,27 @@
   "title": "Are third-party model providers training on my data?",
   "url": "https://www.perplexity.ai/help-center/en/articles/10354963-are-third-party-model-providers-training-on-my-data",
   "via": "wayback"
+ },
+ {
+  "added": 4,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-23",
+  "detected": "2026-12-23",
+  "doc": "training",
+  "excerpts": [
+   "For ChatGPT Enterprise and ChatGPT Edu, OpenAI does not use prompts, responses, or files to improve its models unless the organization has entered into a separate agreement permitting such use.",
+   "Similarly, for ChatGPT Business, OpenAI does not use this content to improve its models unless the organization has opted in by accepting the applicable online terms.",
+   "Submitting response feedback (thumbs up or thumbs down) does not authorize OpenAI to use the associated conversation for training unless the organization has opted into training.",
+   "Workspace admins can enable or disable response feedback in the Admin Console by navigating to Workspace settings > Allow response feedback."
+  ],
+  "id": "2026-12-23-chatgpt-training",
+  "quotes_checked": 4,
+  "quotes_missing": [],
+  "removed": 3,
+  "title": "How your data is used to improve model performance",
+  "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+  "via": "direct"
  }
 ]
