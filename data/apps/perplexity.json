@@ -53,15 +53,11 @@
   },
   "retention": {
    "answer": "specific",
-   "summary": "Perplexity says it keeps personal information while your account is active and removes it from its servers within 30 days of account deletion. It says some information may be kept longer for legal obligations or legitimate business purposes.",
+   "summary": "Perplexity says it keeps personal information while your account is active and removes it from its servers within 30 days of account deletion.",
    "evidence": [
     {
      "doc": "retention",
      "quote": "We retain your personal information as long as your account is active. If you delete your account, your personal information will be removed from our servers within 30 days."
-    },
-    {
-     "doc": "retention",
-     "quote": "Some information may be retained for compliance with legal obligations or legitimate business purposes"
     }
    ]
   },
