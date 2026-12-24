@@ -1075,5 +1075,25 @@
   "title": "How your data is used to improve model performance",
   "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
   "via": "direct"
+ },
+ {
+  "added": 2,
+  "app": "chatgpt",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-24",
+  "detected": "2026-12-24",
+  "doc": "temporary",
+  "excerpts": [
+   "If you search the web in an Unpersonalized temporary chat, your messages in that chat and your location can still affect the results.",
+   "Learn how ChatGPT ranks search results and uses location."
+  ],
+  "id": "2026-12-24-chatgpt-temporary",
+  "quotes_checked": 2,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "Temporary Chat FAQ",
+  "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq",
+  "via": "direct"
  }
 ]
